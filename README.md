@@ -16,7 +16,7 @@ Instead of running MCP servers through a CLI skill, this plugin connects to your
 
 ```bash
 git clone https://github.com/omnimind-project/OmniClawPlugin
-openclaw plugins install ./openclaw-mcp-adapter
+openclaw plugins install ./OmniClawPlugin
 ```
 
 ## Configuration
