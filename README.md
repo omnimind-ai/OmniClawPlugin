@@ -1,3 +1,5 @@
+使用这个插件的同时，请安装 `OpenClawDocs` 和 `SKILLS`
+
 # MCP Adapter (OpenClaw Plugin)
 
 Exposes MCP (Model Context Protocol) server tools as native OpenClaw agent tools.
@@ -10,16 +12,10 @@ Instead of running MCP servers through a CLI skill, this plugin connects to your
 - Node.js 18+
 - MCP servers you want to connect to
 
-## Installation
+## Install from source
 
 ```bash
-openclaw plugins install mcp-adapter
-```
-
-**Alternative: install from source**
-
-```bash
-git clone https://github.com/androidStern/openclaw-mcp-adapter.git
+git clone https://github.com/omnimind-project/OmniClawPlugin
 openclaw plugins install ./openclaw-mcp-adapter
 ```
 
