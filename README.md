@@ -1,4 +1,7 @@
-使用这个插件的同时，请安装 `OpenClawDocs` 和 `SKILLS`
+使用这个插件的同时，请安装 `OpenClawDocs` 和 `SKILLS` 目录
+
+# Special Thanks
+This plugin is mainly based on the [MCP Adapter](https://github.com/androidStern-personal/openclaw-mcp-adapter) project by [androidStern-personal] (https://github.com/androidStern-personal) under MIT license.
 
 # MCP Adapter (OpenClaw Plugin)
 
@@ -15,7 +18,7 @@ Instead of running MCP servers through a CLI skill, this plugin connects to your
 ## Install from source
 
 ```bash
-git clone https://github.com/omnimind-project/OmniClawPlugin
+git clone https://github.com/omnimind-ai/OmniClawPlugin
 openclaw plugins install ./OmniClawPlugin
 ```
 
