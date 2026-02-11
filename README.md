@@ -1,4 +1,10 @@
-使用这个插件的同时，请安装 `OpenClawDocs` 和 `SKILLS` 目录
+# Attension
+
+使用这个插件的同时，请安装 `OpenClawDocs` 和 `SKILLS` 目录到你的 OpenClaw.
+你可以直接指定目录，要求 Bot 进行安装。
+
+While using this plugin, please install the `OpenClawDocs` and `SKILLS` directories into your OpenClaw.  
+You can directly specify the directories and request the Bot to perform the installation.
 
 # Special Thanks
 This plugin is mainly based on the [MCP Adapter](https://github.com/androidStern-personal/openclaw-mcp-adapter) project by [androidStern-personal] (https://github.com/androidStern-personal) under MIT license.
@@ -13,7 +19,7 @@ Instead of running MCP servers through a CLI skill, this plugin connects to your
 
 - OpenClaw gateway
 - Node.js 18+
-- MCP servers you want to connect to
+- A Phone Installed with Xiaowan beta version.
 
 ## Install from source
 
@@ -23,6 +29,9 @@ openclaw plugins install ./OmniClawPlugin
 ```
 
 ## Configuration
+Note: The following steps are generally applicable to all types of MCP servers. Remember Xiaowan MCP server running on your Phone is streamableHTTP type.
+
+** You can directly configure the plugin in OpenClaw's WebUI. **
 
 ### 1. Enable the plugin and configure servers
 
